@@ -469,8 +469,6 @@ contact.htmml
 ```
 style.css
 
-style.css
-
 body {
     margin: 0;
 }
