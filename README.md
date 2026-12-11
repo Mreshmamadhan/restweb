@@ -34,7 +34,6 @@ home.html
 <html>
 <head>
     <title>MY CAFE</title>
-    <meta charset="utf-8">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -71,7 +70,6 @@ home.html
 
 ```
 menu.html
-
 <html>
 <head>
     <title>Cafe Menu</title>
@@ -158,10 +156,10 @@ menu.html
 </body>
 </html>
 
+
 ```
 ```
 admin.html
-
 <html>
 <head>
     <title>Cafe Crew</title>
@@ -244,6 +242,8 @@ admin.html
 </html>
 
 
+
+
 ```
 ```
 contact.html
@@ -251,7 +251,6 @@ contact.html
 <html>
 <head>
     <title>Cafe Contact</title>
-    <meta charset="utf-8">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -283,9 +282,12 @@ contact.html
 </footer>
 </body>
 </html>
+
 ```
 
 ```
+style.css
+
 style.css
 
 body {
@@ -307,7 +309,6 @@ body {
 }
 .nav a {
     color: white;
-    text-decoration: none;
     font-size: 18px;
     margin-left: 25px;
     font-weight: bold;
@@ -338,7 +339,6 @@ body {
     border-radius: 14px;
     padding:10px;
     backdrop-filter: blur(8px);
-    z-index: 2;
     max-width:700px;
 }
 .quote-box p {
@@ -359,7 +359,6 @@ body {
     box-shadow: 0 10px 28px rgba(114, 110, 110, 0.4);
     color: #fff;
     text-align: center;
-    z-index: 60;
     backdrop-filter: blur(4px);
 }
 .offer-image{
@@ -422,7 +421,6 @@ body {
     box-shadow: 0 2px 8px rgba(0,0,0,0.15);
     padding: 15px;
     text-align: center;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
     cursor: pointer;
 }
 .card:hover{
@@ -560,7 +558,6 @@ body {
     bottom: 0;
     left: 0;
     width: 100%;
-    z-index: 50;
 }
 .f p{
     margin: 0;
